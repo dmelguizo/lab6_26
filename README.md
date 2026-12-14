@@ -1,1 +1,1 @@
-# lab_26
+# Exercises lab6 in 2026
